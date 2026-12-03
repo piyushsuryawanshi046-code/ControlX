@@ -1,0 +1,6 @@
+{
+  "appId": "com.controlx.habittracker",
+  "appName": "ControlX",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
